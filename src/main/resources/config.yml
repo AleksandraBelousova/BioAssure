@@ -1,0 +1,7 @@
+validationRules:
+  - "com.gene_archive.validator.engine.rules.FilePresenceRule"
+  - "com.gene_archive.validator.engine.rules.MetadataConsistencyRule"
+  - "com.gene_archive.validator.engine.rules.ValidCharactersRule"
+  - "com.gene_archive.validator.engine.rules.TranslationConsistencyRule"
+
+ruleParameters: {}
